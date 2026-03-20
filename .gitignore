@@ -1,3 +1,4 @@
 input
 .idea
 utils/model
+utils/__pycache__
